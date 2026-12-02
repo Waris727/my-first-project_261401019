@@ -1,2 +1,7 @@
-# my-first-project_<261401019> 
-"My first GitHub repository"
+# My First Project
+## About
+This is my first GitHub repository created in ICT Lab.
+## Student Info
+- Name: [Muhammad Waris]
+- Program: BSCE
+- Date: December, 2026 
